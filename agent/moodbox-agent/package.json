@@ -1,0 +1,12 @@
+{
+  "name": "moodbox-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "moodbox-agent": "./bin/moodbox-agent.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
